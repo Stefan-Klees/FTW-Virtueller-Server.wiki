@@ -3,7 +3,7 @@
 
 Download VirtualBox Machine
 
-*Passwörter für den Betrieb
+### Passwörter für den Betrieb
 
 MySql User: ftw Passwort: geheim
 
