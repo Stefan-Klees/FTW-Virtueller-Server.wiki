@@ -22,9 +22,9 @@ Beim Client folgenden Eintrag am Ende der Datei hinzufügen, ansonsten ist keine
 
 IP Adresse des Virtuellen Servers ftw-virtualbox ftw-VirtualBox ftw-sim.de wwww.ftw-sim.de
 
-Beispiel:
+**Beispiel:**
 
-192.168.0.65 ftw-virtualbox ftw-VirtualBox ftw-sim.de wwww.ftw-sim.de
+`192.168.0.65 ftw-virtualbox ftw-VirtualBox ftw-sim.de wwww.ftw-sim.de`
 
 #### Linux
 
