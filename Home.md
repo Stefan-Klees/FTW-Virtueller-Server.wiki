@@ -33,7 +33,7 @@ Beispiel:
 gleiches Verfahren wie unter Windows.
 
 
-**Die Einträge für ftw-sim.de sind nur notwendig, wenn der Tracking-Client YAACARS zum Einsatz kommen sollte **
+** Die Einträge für ftw-sim.de sind nur notwendig, wenn der Tracking-Client YAACARS zum Einsatz kommen sollte **
 
 
 
