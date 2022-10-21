@@ -16,7 +16,7 @@ Glassfish Admin login User: **admin** Passwort: **geheim**
 ### Einträge in der Hosts Datei
 
 #### Windows
-/Windows/System32/drivers/etc/hosts
+**/Windows/System32/drivers/etc/hosts**
 
 Beim Client folgenden Eintrag am Ende der Datei hinzufügen, ansonsten ist keine Verbindung zum virtuellen Server möglich.
 
@@ -28,12 +28,12 @@ IP Adresse des Virtuellen Servers ftw-virtualbox ftw-VirtualBox ftw-sim.de wwww.
 
 #### Linux
 
-/etc/hosts
+**/etc/hosts**
 
 gleiches Verfahren wie unter Windows.
 
 
-**Die Einträge für ftw-sim.de sind nur notwendig, wenn der Tracking-Client YAACARS zum Einsatz kommen sollte.**
+**Die Einträge für ftw-sim.de sind nur notwendig, wenn der Tracking-Client YAACARS zum Einsatz kommen sollte. Zum Ändern der Hosts Datei sind Administrator Berechtigungen notwendig.**
 
 
 
