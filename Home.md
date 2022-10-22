@@ -38,4 +38,4 @@ gleiches Verfahren wie unter Windows.
 **Die Einträge für ftw-sim.de sind nur notwendig, wenn der Tracking-Client YAACARS zum Einsatz kommen sollte. Zum Ändern der Hosts Datei sind Administrator Berechtigungen notwendig.**
 
 
-
+Nachdem der Server läuft und der Client eingerichtet ist, kann über den Browser auf die Portalseite vom Virtuellen Server zugegriffen werden. Link ist http://ftw-virtualbox oder http://ftw-VirtualBox.
