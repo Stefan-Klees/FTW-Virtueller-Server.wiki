@@ -3,6 +3,8 @@
 
 Download VirtualBox Machine
 
+[Donwload FTW Virtueller Server](https://drive.google.com/file/d/1lUtcd2y1CuA1XCPweC3izmLGG2SC-Fo2/view?usp=sharing)
+
 ### Passwörter für den Betrieb
 
 MySql User: **ftw** Passwort: **geheim**
